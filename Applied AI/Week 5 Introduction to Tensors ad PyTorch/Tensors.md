@@ -11,3 +11,33 @@ Vector -> A list of numbers -> 1D Tensor
 Matrix -> A grid of numbers -> 2D Tensor
 
 Tensor -> Cube/Hypercube -> 3D, 4D, 5D...
+
+Shape -
+
+// Inspecting multi-head attention tensor
+[8, 12, 3, 64]
+
+8 -> Batch Size
+12 -> Attention Heads
+3 -> Number of Tokens
+64 -> Head Dimension
+
+// Pro-tip: If you understand shape, you can read any model.
+
+Matrix Transformation -
+
+A matrix isn't just storage.
+A matrix is a TRANSFORMATION.
+
+It takes a vector in -> and gives a different vector out.
+
+// It's a machine that processes data.
+
+// Capabilities:
+
+- Rotate
+- Scale
+- Stretch
+- Reflect
+- Project
+- Transform meaning
