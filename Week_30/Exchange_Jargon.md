@@ -69,3 +69,7 @@ I will buy 5 stocks of TATA for Rs 200/stock
 
 A limit order of the following type -
 I will sell 5 stocks of TATA for Rs 201/stock
+
+### Market makers -
+
+Big companies that keep the order book liquid (that have a lot of open orders on the orderbook)
